@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subband-music-vad"
+version = "0.1.0"
+description = "Pure-NumPy 16-band FFT music-proof Voice Activity Detector and Berouti/Wiener pre-STT denoiser (<0.4ms/frame)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Aniket Kumar Gupta (Annyy)"}
+]
+keywords = ["vad", "audio", "dsp", "speech", "denoiser", "numpy", "whisper"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+  "numpy>=1.24.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["subband_music_vad*"]
